@@ -1,8 +1,8 @@
 {
-    "versionCode":  2,
-    "versionName":  "1.0.1",
+    "versionCode":  3,
+    "versionName":  "1.0.2",
     "apkUrl":  "https://github.com/Jasonshll/aze-writing-assistant/releases/latest/download/aze-writing-assistant.apk",
-    "notes":  "新增应用内更新：设置 → 检查更新；启动后发现新版本会自动提示（24 小时节流、每版本只弹一次）。\n\n- 版本检查：GitHub Pages 清单 + GitHub API 双源并发，自动选最快可用源\n- 下载：直连 + 三个加速镜像测速选优，4 线程分段并行，断点续传，失败自动重试并切换镜像，完成后 SHA-256 校验\n- v1.0.0 全部功能保留",
-    "sha256":  "b00581745f4ad65f93f6a1e683000d86e5e5117330f02f421514f4f9e954eb13",
-    "sizeBytes":  15240950
+    "notes":  "全数据备份：导出从此包含应用设置、写作统计、章节插图、封面配方、AI 对话历史与电脑配对——换机/换包一键全量迁移。\n\n- 导入预览会列出备份里带着什么，导入后自动恢复（插图按章节对齐，另存的书不串图）\n- 兼容旧版备份：没有扩展包就只导书稿，行为不变\n- 包含 v1.0.1 全部功能（应用内自动更新）",
+    "sha256":  "0997143d1aea1676847e3c1c2334833452edb4a630040548f2929552925d7282",
+    "sizeBytes":  15257334
 }
