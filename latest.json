@@ -1,8 +1,8 @@
 {
-    "versionCode":  4,
-    "versionName":  "1.0.3",
+    "versionCode":  5,
+    "versionName":  "1.0.4",
     "apkUrl":  "https://github.com/Jasonshll/aze-writing-assistant/releases/latest/download/aze-writing-assistant.apk",
-    "notes":  "修复：备份→恢复后章节里的手工空行/纯空格行丢失。\n\n- 导出时为受影响的章节额外携带原样全文，导入后按章节逐字覆盖还原（含手工空行、缩进、分段结构）\n- 备份预览会显示「N 章原文（手工空行原样保留）」\n- 包含 v1.0.2 全部功能（全数据备份 + 应用内更新）",
-    "sha256":  "48c63e66b53d3e5a5fbd7ec6be7a0124b29af47d4abeb91e5cdaff3378ab1595",
-    "sizeBytes":  15257334
+    "notes":  "更新下载重构：下载不再被关弹框/切后台打断。\n\n- 下载改由前台服务执行：通知栏实时进度（百分比/速度/取消按钮），切后台、锁屏照跑\n- 进程被杀自动断点续传，回来接着下\n- 再打开应用时弹框自动恢复到当前界面（下载中/下载完成）\n- 进度条改用应用统一样式；修复进度显示不动的问题\n- 下载完成的通知带「安装」按钮\n- 包含 v1.0.3 全部功能（全数据备份 + 空行无损）",
+    "sha256":  "a1eaf6a6ce8f0b95d99062a0ae8047c0daa91ecc1c2b1ebc6a7df8381acc63ef",
+    "sizeBytes":  15257370
 }
