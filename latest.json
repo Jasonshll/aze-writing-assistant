@@ -1,8 +1,8 @@
 {
-    "versionCode":  3,
-    "versionName":  "1.0.2",
+    "versionCode":  4,
+    "versionName":  "1.0.3",
     "apkUrl":  "https://github.com/Jasonshll/aze-writing-assistant/releases/latest/download/aze-writing-assistant.apk",
-    "notes":  "全数据备份：导出从此包含应用设置、写作统计、章节插图、封面配方、AI 对话历史与电脑配对——换机/换包一键全量迁移。\n\n- 导入预览会列出备份里带着什么，导入后自动恢复（插图按章节对齐，另存的书不串图）\n- 兼容旧版备份：没有扩展包就只导书稿，行为不变\n- 包含 v1.0.1 全部功能（应用内自动更新）",
-    "sha256":  "0997143d1aea1676847e3c1c2334833452edb4a630040548f2929552925d7282",
+    "notes":  "修复：备份→恢复后章节里的手工空行/纯空格行丢失。\n\n- 导出时为受影响的章节额外携带原样全文，导入后按章节逐字覆盖还原（含手工空行、缩进、分段结构）\n- 备份预览会显示「N 章原文（手工空行原样保留）」\n- 包含 v1.0.2 全部功能（全数据备份 + 应用内更新）",
+    "sha256":  "48c63e66b53d3e5a5fbd7ec6be7a0124b29af47d4abeb91e5cdaff3378ab1595",
     "sizeBytes":  15257334
 }
