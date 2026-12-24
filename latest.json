@@ -1,8 +1,8 @@
 {
-    "versionCode":  6,
-    "versionName":  "1.0.5",
+    "versionCode":  7,
+    "versionName":  "1.0.6",
     "apkUrl":  "https://github.com/Jasonshll/aze-writing-assistant/releases/latest/download/aze-writing-assistant.apk",
-    "notes":  "更新下载体验改进：\n\n- 下载连接建立期间显示转圈「正在连接下载源，请耐心等待…」，不再干等 0B\n- 中断后继续下载时立刻显示已下载部分，不再像从头再下\n- 通知栏同步「连接中」状态（转圈进度条）\n- 包含 v1.0.4 全部功能（前台服务后台下载、关弹窗不打断、弹框自动恢复）",
-    "sha256":  "bdb2263154c227a35ff9365577fab943bb628e23a8ad7eaf9cb2172142782a26",
+    "notes":  "修复更新下载的三个严重问题：\n\n- 修复「下到 100% 却不停、没法安装」：分段重试不再重复计数，进度按段高水位记账\n- 修复「提示已下载好但安装说损坏」：缓存成品三重校验（长度 + APK 魔数 + sha256），状态文件按版本/sha 认账，失效状态作废重下；下载任务互斥、取消即时生效\n- 修复「进度一会快一会慢」：速度按净增字节计算，锁内取数\n- 修复 GitHub API 兜底源误抓 debug 安装包的问题\n- 下载完成/失败后服务退出，通知保留在通知栏",
+    "sha256":  "fa78747f7ee9f6b1f5ced82dd03f32c70044ac137b8728244eafcf6e61eaa424",
     "sizeBytes":  15257370
 }
