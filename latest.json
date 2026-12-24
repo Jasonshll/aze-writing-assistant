@@ -1,8 +1,8 @@
 {
-    "versionCode":  7,
-    "versionName":  "1.0.6",
+    "versionCode":  8,
+    "versionName":  "1.0.7",
     "apkUrl":  "https://github.com/Jasonshll/aze-writing-assistant/releases/latest/download/aze-writing-assistant.apk",
-    "notes":  "修复更新下载的三个严重问题：\n\n- 修复「下到 100% 却不停、没法安装」：分段重试不再重复计数，进度按段高水位记账\n- 修复「提示已下载好但安装说损坏」：缓存成品三重校验（长度 + APK 魔数 + sha256），状态文件按版本/sha 认账，失效状态作废重下；下载任务互斥、取消即时生效\n- 修复「进度一会快一会慢」：速度按净增字节计算，锁内取数\n- 修复 GitHub API 兜底源误抓 debug 安装包的问题\n- 下载完成/失败后服务退出，通知保留在通知栏",
-    "sha256":  "fa78747f7ee9f6b1f5ced82dd03f32c70044ac137b8728244eafcf6e61eaa424",
-    "sizeBytes":  15257370
+    "notes":  "界面打磨：底部弹层统一（键盘开着弹层不再闪动）；顶栏与设置等文字按钮改为图标钮（带无障碍语义）；点按反馈全库统一为缩放缓动加轻震动（含书架封面长按）；AI 设置注释精简。",
+    "sha256":  "ae3911b4fd98fc65aaeff9c2a718383434c03b3f6572845fcc9b961dce2bd251",
+    "sizeBytes":  15275170
 }
