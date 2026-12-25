@@ -1,8 +1,8 @@
 {
-    "versionCode":  8,
-    "versionName":  "1.0.7",
+    "versionCode":  9,
+    "versionName":  "1.0.8",
     "apkUrl":  "https://github.com/Jasonshll/aze-writing-assistant/releases/latest/download/aze-writing-assistant.apk",
-    "notes":  "界面打磨：底部弹层统一（键盘开着弹层不再闪动）；顶栏与设置等文字按钮改为图标钮（带无障碍语义）；点按反馈全库统一为缩放缓动加轻震动（含书架封面长按）；AI 设置注释精简。",
-    "sha256":  "ae3911b4fd98fc65aaeff9c2a718383434c03b3f6572845fcc9b961dce2bd251",
-    "sizeBytes":  15275170
+    "notes":  "界面层次打磨：卡片恢复极浅投影、页面底色压深一档，卡与底立刻分开；书籍详情二级入口改分组卡行、「···」菜单改主题同族自绘浮层；章节列表一行一张独立卡；修复底栏下方残留一截背景色、打开书籍详情界面跳动两处问题。",
+    "sha256":  "735ae505000992f09926e945da7bdb288f8a52bfe1138351ed14ab101fc85947",
+    "sizeBytes":  15275166
 }
